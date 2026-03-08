@@ -6,8 +6,8 @@ class Vai < Formula
   # Update the URL and sha256 with each new release.
   # To get the tarball URL: https://registry.npmjs.org/voyageai-cli/-/voyageai-cli-<VERSION>.tgz
   # To compute sha256: curl -sL <URL> | shasum -a 256
-  url "https://registry.npmjs.org/voyageai-cli/-/voyageai-cli-1.29.0.tgz"
-  sha256 "ca15922f279a5b6e9f5ed5d49b3ad6072a8c90bcf00f1a4323df347fb995d0ab"
+  url "https://registry.npmjs.org/voyageai-cli/-/voyageai-cli-1.33.4.tgz"
+  sha256 "a3e6dc7b5b8a30b8c720756409011df968f072a57b7e4900dca04aceb5a26d2c"
   license "MIT"
 
   livecheck do
