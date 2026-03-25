@@ -1,5 +1,11 @@
 # Homebrew Tap for VAI (Voyage AI CLI)
 
+[![Homebrew](https://img.shields.io/badge/Homebrew-tap-FBB040?logo=homebrew&logoColor=white)](https://github.com/mrlynn/homebrew-vai)
+[![npm version](https://img.shields.io/npm/v/voyageai-cli?color=cb3837&logo=npm)](https://www.npmjs.com/package/voyageai-cli)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+[![macOS](https://img.shields.io/badge/macOS-supported-success?logo=apple&logoColor=white)](https://github.com/mrlynn/homebrew-vai)
+[![Linux](https://img.shields.io/badge/Linux-supported-success?logo=linux&logoColor=white)](https://github.com/mrlynn/homebrew-vai)
+
 This is the official [Homebrew](https://brew.sh/) tap for **vai** — a CLI toolkit for building RAG pipelines with Voyage AI embeddings and MongoDB Atlas Vector Search.
 
 ## Installation
